@@ -1,0 +1,21 @@
+node_modules
+*.log*
+.nuxt
+.nitro
+.cache
+.output
+.env
+/dist
+pnpm-lock.yaml
+package-lock.json
+.history
+tests/unit/coverage
+tests/unit/report
+.eslintcache
+.stylelintcache
+.VSCodeCounter
+openapitools.json
+stats.html
+*auto-imports.d.ts*
+*components.d.ts*
+#java -jar test.jar --server.port=8081
